@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+.env.local
+venv/
+env/
+*.log
+
+# Конфигурационные файлы с секретами
+config.json
+credentials.json
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Системные файлы
+.DS_Store
+Thumbs.db
